@@ -118,5 +118,4 @@ The tests cover matching priority, partial fills, cancel/modify behavior, valida
 - Prices use `decimal`.
 - Quantities use whole-number `long` values.
 - Order IDs must be unique while active.
-- The core engines are intentionally single-threaded.
 - `SequentialOrderBookEngine` provides the optional producer-consumer concurrency wrapper for Task 1.
